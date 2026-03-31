@@ -39,7 +39,7 @@ export default function CreateContainerDialog() {
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
         <Button size="sm">
-          <Plus className="mr-1 h-4 w-4" />
+          <Plus className="mr-1 h-4 w-4" strokeWidth={1.5} />
           Crear Contenedor
         </Button>
       </DialogTrigger>

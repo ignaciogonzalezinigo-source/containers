@@ -37,12 +37,12 @@ export default async function ContainerChatPage({
     <div className="max-w-2xl mx-auto flex flex-col h-[calc(100vh-64px)]">
       {/* Header */}
       <div className="bg-white border-b border-gray-200 px-4 py-2 shadow-sm">
-        <p className="font-bold text-[#002147]">{container.tracking_id}</p>
+        <p className="font-bold text-[#001A33]">{container.tracking_id}</p>
         <p className="text-xs text-gray-500 capitalize">{container.status}</p>
       </div>
 
       {/* Log history */}
-      <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-gray-50">
+      <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-50">
         {logs && logs.length > 0 ? (
           logs.map((log) => {
             const profile = log.profiles as LogProfile
@@ -76,8 +76,8 @@ export default async function ContainerChatPage({
                       className="h-5 w-5 rounded-full object-cover"
                     />
                   ) : (
-                    <div className="h-5 w-5 rounded-full bg-[#002147]/10 flex items-center justify-center">
-                      <span className="text-[9px] font-bold text-[#002147]">
+                    <div className="h-5 w-5 rounded-full bg-[#001A33]/8 flex items-center justify-center">
+                      <span className="text-[9px] font-bold text-[#001A33]">
                         {(profile?.role?.[0] ?? 'U').toUpperCase()}
                       </span>
                     </div>

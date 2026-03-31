@@ -20,14 +20,14 @@ export default function OperativoLayout({
 
   return (
     <div className="min-h-screen flex flex-col bg-gray-50">
-      <header className="bg-[#002147] px-4 py-3 flex items-center justify-between shadow-md">
-        <div className="flex items-center gap-2">
-          <Anchor className="h-5 w-5 text-white/80" />
+      <header className="bg-[#001A33] px-6 py-3 flex items-center justify-between">
+        <div className="flex items-center gap-3">
+          <Anchor className="h-5 w-5 text-white/70" strokeWidth={1.5} />
           <div>
-            <p className="text-xs font-bold tracking-widest text-white uppercase leading-none">
+            <p className="text-[11px] font-semibold tracking-[0.15em] text-white uppercase leading-none">
               Rich Marine Containers
             </p>
-            <p className="text-[10px] text-white/50 tracking-wider uppercase">
+            <p className="text-[9px] text-white/40 tracking-[0.12em] uppercase mt-0.5">
               Panel Operativo
             </p>
           </div>

@@ -12,21 +12,21 @@ export default async function OperativoPage() {
     .order('created_at', { ascending: false })
 
   return (
-    <div className="max-w-2xl mx-auto space-y-3">
-      <h2 className="text-base font-semibold text-gray-700">
+    <div className="max-w-2xl mx-auto space-y-4">
+      <h2 className="text-sm font-semibold text-gray-700 uppercase tracking-[0.08em]">
         Contenedores en proceso
       </h2>
 
       {containers && containers.length > 0 ? (
         containers.map((container) => (
           <Link key={container.id} href={`/operativo/${container.id}`}>
-            <Card className="hover:shadow-md transition-shadow cursor-pointer">
-              <CardHeader className="py-3 px-4">
-                <CardTitle className="text-sm font-medium text-gray-900">
+            <Card className="hover:shadow-md transition-shadow cursor-pointer border-gray-100">
+              <CardHeader className="py-4 px-5">
+                <CardTitle className="text-sm font-semibold text-gray-900">
                   {container.tracking_id}
                 </CardTitle>
               </CardHeader>
-              <CardContent className="py-2 px-4">
+              <CardContent className="py-3 px-5">
                 <p className="text-xs text-gray-500">
                   Creado:{' '}
                   {new Date(container.created_at).toLocaleDateString('es-MX', {

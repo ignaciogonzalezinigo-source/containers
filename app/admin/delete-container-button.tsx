@@ -34,7 +34,7 @@ export default function DeleteContainerButton({ id }: { id: string }) {
       onClick={handleDelete}
       disabled={loading}
     >
-      <Trash2 className="h-3.5 w-3.5" />
+      <Trash2 className="h-3.5 w-3.5" strokeWidth={1.5} />
     </Button>
   )
 }

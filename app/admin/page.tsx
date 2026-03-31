@@ -72,25 +72,25 @@ export default async function AdminPage({
   const { data: containers } = await query
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-6">
       {/* Dashboard */}
-      <div className="grid grid-cols-3 gap-3">
-        <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-4">
-          <p className="text-xs font-semibold text-amber-600 uppercase tracking-wide">En Proceso</p>
-          <p className="text-3xl font-bold text-[#002147] mt-1">{countEnProceso}</p>
+      <div className="grid grid-cols-3 gap-4">
+        <div className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+          <p className="text-[10px] font-semibold text-amber-600 uppercase tracking-[0.12em]">En Proceso</p>
+          <p className="text-4xl font-bold text-[#001A33] mt-2">{countEnProceso}</p>
         </div>
-        <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-4">
-          <p className="text-xs font-semibold text-blue-600 uppercase tracking-wide">Supervisados</p>
-          <p className="text-3xl font-bold text-[#002147] mt-1">{countSupervisados}</p>
+        <div className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+          <p className="text-[10px] font-semibold text-blue-600 uppercase tracking-[0.12em]">Supervisados</p>
+          <p className="text-4xl font-bold text-[#001A33] mt-2">{countSupervisados}</p>
         </div>
-        <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-4">
-          <p className="text-xs font-semibold text-green-600 uppercase tracking-wide">Completados</p>
-          <p className="text-3xl font-bold text-[#002147] mt-1">{countCompletados}</p>
+        <div className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+          <p className="text-[10px] font-semibold text-green-600 uppercase tracking-[0.12em]">Completados</p>
+          <p className="text-4xl font-bold text-[#001A33] mt-2">{countCompletados}</p>
         </div>
       </div>
 
       <div className="flex items-center justify-between">
-        <h2 className="text-sm font-medium text-gray-600">Contenedores</h2>
+        <h2 className="text-sm font-semibold text-gray-700">Contenedores</h2>
         <CreateContainerDialog />
       </div>
 
@@ -101,12 +101,12 @@ export default async function AdminPage({
           name="q"
           defaultValue={q ?? ''}
           placeholder="Buscar por Tracking ID…"
-          className="text-sm border border-gray-200 rounded-lg px-3 py-1.5 bg-white text-gray-700 focus:outline-none focus:ring-1 focus:ring-[#002147] w-52"
+          className="text-sm border border-gray-200 rounded-lg px-3 py-1.5 bg-white text-gray-700 focus:outline-none focus:ring-1 focus:ring-[#001A33] w-52"
         />
         <select
           name="status"
           defaultValue={status ?? 'all'}
-          className="text-sm border border-gray-200 rounded-lg px-3 py-1.5 bg-white text-gray-700 focus:outline-none focus:ring-1 focus:ring-[#002147]"
+          className="text-sm border border-gray-200 rounded-lg px-3 py-1.5 bg-white text-gray-700 focus:outline-none focus:ring-1 focus:ring-[#001A33]"
         >
           <option value="all">Todos los estados</option>
           <option value="en_proceso">En proceso</option>
@@ -116,7 +116,7 @@ export default async function AdminPage({
           type="date"
           name="date"
           defaultValue={date ?? ''}
-          className="text-sm border border-gray-200 rounded-lg px-3 py-1.5 bg-white text-gray-700 focus:outline-none focus:ring-1 focus:ring-[#002147]"
+          className="text-sm border border-gray-200 rounded-lg px-3 py-1.5 bg-white text-gray-700 focus:outline-none focus:ring-1 focus:ring-[#001A33]"
         />
         <button
           type="submit"
@@ -134,7 +134,7 @@ export default async function AdminPage({
         )}
       </form>
 
-      <div className="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+      <div className="bg-white rounded-xl border border-gray-100 shadow-sm overflow-hidden">
         <Table>
           <TableHeader>
             <TableRow className="bg-gray-50">
@@ -151,7 +151,7 @@ export default async function AdminPage({
                   <TableCell>
                     <Link
                       href={`/admin/${container.id}`}
-                      className="font-medium text-[#002147] hover:text-blue-700"
+                      className="font-medium text-[#001A33] hover:text-blue-700"
                     >
                       {container.tracking_id}
                     </Link>

@@ -154,13 +154,13 @@ export default async function AdminContainerPage({
   return (
     <div className="max-w-2xl mx-auto space-y-4">
       {/* Container info + actions */}
-      <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-4">
+      <div className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
         <div className="flex items-start justify-between">
           <div>
             <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide">
               Tracking ID
             </p>
-            <p className="font-bold text-lg text-[#002147]">{container.tracking_id}</p>
+            <p className="font-bold text-lg text-[#001A33]">{container.tracking_id}</p>
             <p className="text-xs text-gray-500 mt-1 capitalize">
               Estado: {container.status ?? 'sin estado'}
             </p>
@@ -192,7 +192,7 @@ export default async function AdminContainerPage({
                   <Button
                     type="submit"
                     size="sm"
-                    className="bg-[#002147] hover:bg-[#003580] text-white"
+                    className="bg-[#001A33] hover:bg-[#002147] text-white"
                     disabled={!container.is_supervised}
                     title={
                       !container.is_supervised
@@ -210,15 +210,15 @@ export default async function AdminContainerPage({
       </div>
 
       {/* Log history */}
-      <div className="space-y-2">
-        <h3 className="text-sm font-medium text-gray-600">Historial de registros</h3>
+      <div className="space-y-3">
+        <h3 className="text-sm font-semibold text-gray-700">Historial de registros</h3>
         {logs && logs.length > 0 ? (
           logs.map((log) => {
             const profile = log.profiles as LogProfile
             return (
               <div
                 key={log.id}
-                className="bg-white rounded-xl border border-gray-200 shadow-sm p-3"
+                className="bg-white rounded-xl border border-gray-100 shadow-sm p-4"
               >
                 {log.type === 'texto' ? (
                   <p className="text-sm text-gray-800 whitespace-pre-wrap">{log.content}</p>
@@ -245,8 +245,8 @@ export default async function AdminContainerPage({
                       className="h-5 w-5 rounded-full object-cover"
                     />
                   ) : (
-                    <div className="h-5 w-5 rounded-full bg-[#002147]/10 flex items-center justify-center">
-                      <span className="text-[9px] font-bold text-[#002147]">
+                    <div className="h-5 w-5 rounded-full bg-[#001A33]/8 flex items-center justify-center">
+                      <span className="text-[9px] font-bold text-[#001A33]">
                         {(profile?.role?.[0] ?? 'U').toUpperCase()}
                       </span>
                     </div>

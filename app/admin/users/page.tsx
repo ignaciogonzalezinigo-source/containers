@@ -14,9 +14,9 @@ export default async function AdminUsersPage() {
     .order('created_at', { ascending: false })
 
   return (
-    <div className="space-y-4">
-      <h2 className="text-sm font-medium text-gray-600">Usuarios</h2>
-      <div className="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+    <div className="space-y-6">
+      <h2 className="text-sm font-semibold text-gray-700">Usuarios</h2>
+      <div className="bg-white rounded-xl border border-gray-100 shadow-sm overflow-hidden">
         <table className="w-full text-sm">
           <thead className="bg-gray-50 border-b border-gray-200">
             <tr>
@@ -43,7 +43,7 @@ export default async function AdminUsersPage() {
                     <span
                       className={`inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium ${
                         profile.role === 'admin'
-                          ? 'bg-[#002147]/10 text-[#002147]'
+                          ? 'bg-[#001A33]/8 text-[#001A33]'
                           : profile.role === 'operativo'
                           ? 'bg-blue-100 text-blue-800'
                           : 'bg-gray-100 text-gray-600'
@@ -58,7 +58,7 @@ export default async function AdminUsersPage() {
                       <select
                         name="role"
                         defaultValue={profile.role ?? ''}
-                        className="text-xs border border-gray-200 rounded-lg px-2 py-1 bg-white text-gray-700 focus:outline-none focus:ring-1 focus:ring-[#002147]"
+                        className="text-xs border border-gray-200 rounded-lg px-2 py-1 bg-white text-gray-700 focus:outline-none focus:ring-1 focus:ring-[#001A33]"
                       >
                         {ROLES.map((r) => (
                           <option key={r} value={r}>

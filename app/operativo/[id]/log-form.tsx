@@ -94,7 +94,7 @@ export default function LogForm({
       <input
         ref={fileRef}
         type="file"
-        accept="image/*"
+        accept="image/*,video/*"
         capture="environment"
         className="hidden"
         disabled={loading}
@@ -116,7 +116,7 @@ export default function LogForm({
         className="p-2 rounded-lg text-gray-500 hover:bg-gray-100 disabled:opacity-50"
         aria-label="Adjuntar foto"
       >
-        <Camera className="h-5 w-5" />
+        <Camera className="h-5 w-5" strokeWidth={1.5} />
       </button>
       <Input
         placeholder="Escribe un mensaje…"

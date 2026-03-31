@@ -46,13 +46,13 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-[#002147] px-4">
+    <div className="min-h-screen flex flex-col items-center justify-center bg-[#001A33] px-4">
       {/* Brand */}
       <div className="flex flex-col items-center gap-2 mb-8">
         <div className="bg-white/10 rounded-full p-3">
-          <Anchor className="h-8 w-8 text-white" />
+          <Anchor className="h-8 w-8 text-white" strokeWidth={1.5} />
         </div>
-        <h1 className="text-2xl font-bold tracking-widest text-white uppercase">
+        <h1 className="text-2xl font-semibold tracking-[0.15em] text-white uppercase">
           Rich Marine Containers
         </h1>
         <p className="text-sm text-white/50 tracking-wide">Sistema de Gestión</p>
@@ -60,7 +60,7 @@ export default function LoginPage() {
 
       {/* Card */}
       <div className="w-full max-w-sm bg-white rounded-2xl shadow-2xl p-8">
-        <h2 className="text-lg font-semibold text-[#002147] mb-6 text-center">
+        <h2 className="text-lg font-semibold text-[#001A33] mb-6 text-center">
           Iniciar sesión
         </h2>
         <form onSubmit={handleSubmit} className="space-y-5">
@@ -77,7 +77,7 @@ export default function LoginPage() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-lg border border-gray-200 px-4 py-2.5 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#002147] focus:border-transparent"
+              className="w-full rounded-lg border border-gray-200 px-4 py-2.5 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#001A33] focus:border-transparent"
               placeholder="correo@ejemplo.com"
             />
           </div>
@@ -94,7 +94,7 @@ export default function LoginPage() {
               required
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full rounded-lg border border-gray-200 px-4 py-2.5 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#002147] focus:border-transparent"
+              className="w-full rounded-lg border border-gray-200 px-4 py-2.5 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#001A33] focus:border-transparent"
               placeholder="••••••••"
             />
           </div>
@@ -106,7 +106,7 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-[#002147] hover:bg-[#003580] disabled:opacity-50 text-white font-semibold py-2.5 px-4 rounded-lg transition-colors text-sm tracking-wide"
+            className="w-full bg-[#001A33] hover:bg-[#002147] disabled:opacity-50 text-white font-semibold py-2.5 px-4 rounded-lg transition-colors text-sm tracking-wide"
           >
             {loading ? 'Ingresando…' : 'Ingresar'}
           </button>

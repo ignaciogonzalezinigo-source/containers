@@ -74,7 +74,7 @@ export default function AvatarUploadButton({
         disabled={loading}
         className="text-xs text-gray-400 hover:text-gray-600 flex items-center gap-1 disabled:opacity-50"
       >
-        <Upload className="h-3 w-3" />
+        <Upload className="h-3 w-3" strokeWidth={1.5} />
         {loading ? 'Subiendo…' : 'Subir foto'}
       </button>
     </div>
